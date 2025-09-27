@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" ?>
+<FishDatabase>
+	<Fish>
+		<SequenceID>ANGBF20080-19|Labeo sp. RAJ-2011|COI-5P|JX946385</SequenceID>
+		<RawName>Labeo</RawName>
+		<Kingdom>Animalia</Kingdom>
+		<Phylum>Chordata</Phylum>
+		<Class>Actinopterygii</Class>
+		<Order>Cypriniformes</Order>
+		<Family>Cyprinidae</Family>
+		<Genus>Labeo</Genus>
+		<Species>Labeo rohita</Species>
+	</Fish>
+	<Fish>
+		<SequenceID>ANGBF20638-19|Pethia ticto|COI-5P|KF429936</SequenceID>
+		<RawName>Pethia ticto</RawName>
+		<Kingdom>Animalia</Kingdom>
+		<Phylum>Chordata</Phylum>
+		<Class>Actinopterygii</Class>
+		<Order>Cypriniformes</Order>
+		<Family>Cyprinidae</Family>
+		<Genus>Pethia</Genus>
+		<Species>Pethia ticto</Species>
+	</Fish>
+	<Fish>
+		<SequenceID>ANGBF30922-19|Channa orientalis|COI-5P|MG736590</SequenceID>
+		<RawName>Channa orientalis</RawName>
+		<Kingdom>Animalia</Kingdom>
+		<Phylum>Chordata</Phylum>
+		<Class>Actinopterygii</Class>
+		<Order>Anabantiformes</Order>
+		<Family>Channidae</Family>
+		<Genus>Channa</Genus>
+		<Species>Channa orientalis</Species>
+	</Fish>
+	<Fish>
+		<SequenceID>ANGBF30956-19|Channa punctata|COI-5P|MF601323</SequenceID>
+		<RawName>Channa punctata</RawName>
+		<Kingdom>Animalia</Kingdom>
+		<Phylum>Chordata</Phylum>
+		<Class>Actinopterygii</Class>
+		<Order>Anabantiformes</Order>
+		<Family>Channidae</Family>
+		<Genus>Channa</Genus>
+		<Species>Channa punctata</Species>
+	</Fish>
+	<Fish>
+		<SequenceID>ANGBF40614-19|Terapon jarbua|COI-5P|MG495941</SequenceID>
+		<RawName>Terapon jarbua</RawName>
+		<Kingdom>Animalia</Kingdom>
+		<Phylum>Chordata</Phylum>
+		<Class>Actinopterygii</Class>
+		<Order>Perciformes</Order>
+		<Family>Terapontidae</Family>
+		<Genus>Terapon</Genus>
+		<Species>Terapon jarbua</Species>
+	</Fish>
+	<Fish>
+		<SequenceID>...</SequenceID>
+		<RawName>...</RawName>
+		<Kingdom>...</Kingdom>
+		<Phylum>...</Phylum>
+		<Class>...</Class>
+		<Order>...</Order>
+		<Family>...</Family>
+		<Genus>...</Genus>
+		<Species>...</Species>
+	</Fish>
+</FishDatabase>

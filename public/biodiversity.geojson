@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.9629, 15.9129] },
+      "properties": {
+        "name": "Andhra Coast Biodiversity Hotspot",
+        "speciesCount": 350,
+        "depth": 120,
+        "details": "Rich coral reef ecosystem. High fish diversity."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80.2921, 13.0827] },
+      "properties": {
+        "name": "Chennai Coastal Zone",
+        "speciesCount": 210,
+        "depth": 80,
+        "details": "Mangrove and estuarine species."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.8777, 19.0760] },
+      "properties": {
+        "name": "Mumbai Offshore",
+        "speciesCount": 180,
+        "depth": 60,
+        "details": "Diverse plankton and pelagic fish."
+      }
+    }
+  ]
+}

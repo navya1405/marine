@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.8347, 18.9220] },
+      "properties": {
+        "name": "Mumbai Port",
+        "exports": 12000000,
+        "details": "Largest port by tonnage in India. Major exports: textiles, chemicals."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80.2785, 13.0827] },
+      "properties": {
+        "name": "Chennai Port",
+        "exports": 9000000,
+        "details": "Major automobile and machinery export hub."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.3674, 22.5726] },
+      "properties": {
+        "name": "Kolkata Port",
+        "exports": 7000000,
+        "details": "Exports: jute, tea, steel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [73.0243, 19.0728] },
+      "properties": {
+        "name": "JNPT",
+        "exports": 11000000,
+        "details": "Jawaharlal Nehru Port Trust, major container port."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [83.2185, 17.6868] },
+      "properties": {
+        "name": "Visakhapatnam Port",
+        "exports": 8000000,
+        "details": "Exports: iron ore, coal, petroleum."
+      }
+    }
+  ]
+}

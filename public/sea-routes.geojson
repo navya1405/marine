@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.8347, 18.9220], [73.5, 15.5], [76.5, 10.5], [80.2, 6.0], [90.0, 5.0], [100.0, 3.0], [103.8198, 1.3521]
+        ]
+      },
+      "properties": {
+        "name": "Mumbai to Singapore",
+        "type": "export",
+        "details": "Major export route for electronics and textiles. Volume: 2M TEU/year."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2785, 13.0827], [77.0, 15.0], [72.0, 18.0], [67.0, 20.0], [62.0, 22.0], [58.0, 24.0], [55.2708, 25.2048]
+        ]
+      },
+      "properties": {
+        "name": "Chennai to Dubai",
+        "type": "export",
+        "details": "Exports: Automobiles, machinery. Volume: 1.2M TEU/year."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [88.3674, 22.5726], [92.0, 24.0], [98.0, 26.0], [104.0, 30.0], [110.0, 34.0], [116.4074, 39.9042]
+        ]
+      },
+      "properties": {
+        "name": "Kolkata to Beijing",
+        "type": "import",
+        "details": "Imports: Electronics, chemicals. Volume: 1.5M TEU/year."
+      }
+    }
+  ]
+}
